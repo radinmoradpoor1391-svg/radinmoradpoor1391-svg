@@ -14,7 +14,7 @@ Frontend developer moving into full-stack engineering — I design and ship real
 products, and explore practical ways to put AI to work.
 
 <p>
-  <a href="https://heydayy.ir"><img src="https://img.shields.io/badge/website-heydayy.ir-58a6ff?style=flat&logo=googlechrome&logoColor=58a6ff" alt="Website"></a>
+  <a href="https://radinmoradpoor.ir/"><img src="https://img.shields.io/badge/website-radinmoradpoor.ir-58a6ff?style=flat&logo=googlechrome&logoColor=58a6ff" alt="Website"></a>
   <a href="https://github.com/radinmoradpoor1391-svg"><img src="https://img.shields.io/badge/github-radinmoradpoor1391--svg-bc8cff?style=flat&logo=github&logoColor=bc8cff" alt="GitHub"></a>
   <a href="https://www.youtube.com/channel/UCQp7b8XNnLfMbhIZE-_Cekw"><img src="https://img.shields.io/badge/youtube-Radin-56d4dd?style=flat&logo=youtube&logoColor=56d4dd" alt="YouTube"></a>
 </p>
@@ -115,7 +115,7 @@ managing inventory.
 
 ## Connect With Me
 
-- 🌐 **Website:** https://heydayy.ir
+- 🌐 **Website:** https://radinmoradpoor.ir/
 - 🐙 **GitHub:** https://github.com/radinmoradpoor1391-svg
 - ▶️ **YouTube:** https://www.youtube.com/channel/UCQp7b8XNnLfMbhIZE-_Cekw
 
